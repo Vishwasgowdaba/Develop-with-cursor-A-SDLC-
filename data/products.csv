@@ -1,0 +1,101 @@
+product_id,product_name,category,price,sku,in_stock
+12e0693d-2f2a-4927-80d3-3f47d21b1a61,Printer,Electronics,186.1,ELE-9221-C,425
+847f4224-00f1-4d40-8e63-c59514faf6ef,Mouse,Electronics,472.37,ELE-5835-C,411
+f548e80b-62c8-4da8-85f8-155340e84e25,Sunglasses,Apparel,74.67,APP-4696-D,495
+c021ed6d-073a-4a64-81e6-0324a52055ef,Basic Fitness Tracker,Sports,11.89,SPO-9791-A,232
+cfa206d8-b4f7-4bfa-895e-29ed1fe2daca,Rug,Home,412.1,HOM-7086-A,345
+726d9b4c-6e48-4c12-bc0d-b4a376d43211,Elite TV,Electronics,458.05,ELE-4626-A,325
+c58a5ff9-eadb-4465-8bf5-8275b98a606a,Musical Toy,Toys,62.75,TOY-1742-A,155
+78cc9b2f-7554-40ba-a462-61c50b56db8f,Classic Board Game,Toys,197.38,TOY-7078-D,300
+61a9bee8-25d7-4c93-b069-27497bef5823,Power Bank,Electronics,417.68,ELE-7686-C,16
+40056671-86dd-40de-98cf-a4fa5c573595,Blanket,Home,475.52,HOM-6942-A,351
+b16c1df2-f2a8-4364-a775-4c7465ed1dbd,Shelf,Home,324.19,HOM-1992-D,141
+a14e609d-e039-44c4-9cc1-e0bdeff47f55,Headphones,Electronics,412.97,ELE-2501-B,328
+0683c090-741b-4117-a705-362c03b865b1,Elite Basketball,Sports,125.57,SPO-3063-B,35
+d35814e4-c47a-41a4-9d3a-fcdd584f2486,Dumbbells,Sports,407.46,SPO-4817-C,396
+c91aec98-2766-4aa7-898b-81b6e7f94a4d,Classic Webcam,Electronics,493.83,ELE-9850-C,408
+44c579dc-9021-467d-9d12-f34d033f62f6,Headphones,Electronics,17.76,ELE-1243-C,404
+7a07f5cf-1196-401e-b105-f89ef58b3f14,Scanner,Electronics,91.25,ELE-1858-B,379
+54833561-b191-4b7a-98fb-60db1960cf7b,Pro Jump Rope,Toys,240.74,TOY-6931-A,231
+23e68cc4-a2ce-4cfc-a852-22975645f31a,Running Shoes,Sports,26.47,SPO-9543-C,234
+6cad7e5a-4f63-4ec9-b7b0-9694132c43d2,Jeans,Apparel,424.41,APP-7984-A,251
+1925738d-3bcd-4da7-8a17-dd08bd8bcac8,Puzzle,Toys,164.45,TOY-3430-A,64
+6b899ace-cb0c-4176-84e0-e9e8000f50e2,Cabinet,Home,276.44,HOM-6327-D,305
+1002c8e7-c4f9-4e14-8882-69b40bfb46e6,Helmet,Sports,304.69,SPO-2624-A,436
+c1e2edca-c47b-445e-bf68-3b5f1e4bfe97,Dumbbells,Sports,444.61,SPO-7779-C,423
+9d254873-d5cd-4500-ab71-6fe4f63cb2c9,Drone,Toys,52.07,TOY-7992-C,340
+7715c57a-0014-4aa5-bb7d-50a8b31dc0dd,Clock,Home,344.98,HOM-8770-A,46
+d17141b0-d5ca-4378-aa07-3348ad55af93,Jacket,Apparel,373.57,APP-7105-B,284
+c7ac8a72-83a7-4776-81a4-53c282a4521e,Blazer,Apparel,283.03,APP-3002-D,181
+87b9f882-a571-4eff-8b80-7d509f4a9985,Doll,Toys,302.2,TOY-6761-A,295
+fc6b0ce0-eb9f-437f-890f-af69eb5b0f9b,Advanced Dumbbells,Sports,116.0,SPO-2773-C,432
+ac979122-22b1-4bfc-82ab-2645f767b3d9,Standard Fitness Tracker,Sports,289.18,SPO-8030-A,311
+085da85c-00a9-4d6a-ab60-af2bbc2c26a6,Standard Lamp,Home,461.16,HOM-6751-A,92
+e0b6c6bc-8d59-41f9-b38b-3294c0dd406a,Scanner,Electronics,39.44,ELE-1502-A,382
+d01a1945-e138-4e25-81ba-1cf546a8c178,Dumbbells,Sports,229.55,SPO-3578-C,159
+546f44ea-fc08-439f-8e80-b6393d84fd6c,Drawer,Home,442.25,HOM-3549-B,386
+bf591d9d-0768-49fe-8328-3cc40de1884d,Football,Sports,139.69,SPO-7947-D,310
+c171dc64-10e1-4130-acce-391e59ced0cb,Pro Kite,Toys,175.86,TOY-2816-C,347
+16789294-57f5-42a7-a5f7-e68f7d99310f,Hockey Stick,Sports,157.67,SPO-4612-D,306
+2011d1d8-bf78-496d-9db1-a9460ad59f4d,Deluxe T-Shirt,Apparel,384.84,APP-5186-C,167
+167a552d-1efa-4ff9-8f0f-369602e227f4,T-Shirt,Apparel,218.17,APP-3116-D,272
+ac7b4676-2f91-4d1d-a5d8-eb91ef0947cf,Router,Electronics,335.68,ELE-6802-A,203
+e5e22a9a-fc1e-4653-b466-2c507751fb37,Pro Watch,Apparel,431.74,APP-8033-D,363
+45fa4a65-6814-45b9-b265-11410c13c2e7,Premium Musical Toy,Toys,483.27,TOY-3815-D,425
+aa905f81-d3de-4f97-a71a-4a7b14fc6c1f,Table,Home,57.4,HOM-8138-D,268
+28329adc-1a59-46c2-84f8-f5c726d4c91b,Belt,Apparel,374.17,APP-4630-C,398
+c8af26ee-78c3-4844-ab5c-116d40bc3153,Tablet,Electronics,61.44,ELE-9355-B,463
+34da233b-afee-49ea-8d49-5381970a231b,Clock,Home,410.38,HOM-3419-B,52
+16149e4c-33b4-4a8e-bcba-592b3cb6e1e3,Classic Mouse,Electronics,381.31,ELE-2234-B,487
+f3df6387-29be-4cb7-abf8-15ba998cb93d,Yo-Yo,Toys,381.14,TOY-8354-C,442
+80028d71-44ec-4d21-a5e0-7ac53baca13c,Bed,Home,237.12,HOM-5961-C,302
+838af904-ecac-474a-b576-d02506156559,Scarf,Apparel,158.65,APP-8404-A,29
+84504771-72c8-46fc-b620-06d90127df8d,Pro Mirror,Home,309.43,HOM-9307-D,236
+e67b5149-679f-4d9e-b92c-93d4097a5dcf,Tennis Ball,Sports,370.77,SPO-1672-D,465
+da49cece-ccc2-49ac-b99d-bb5db981b8c1,Dumbbells,Sports,240.44,SPO-3471-A,230
+e741c549-34fa-4be3-973f-3eb1447eed97,Gloves,Apparel,46.74,APP-3827-A,126
+6caa79a8-d6c1-43d0-b7d6-76c8e557d26f,Yo-Yo,Toys,306.85,TOY-6962-C,469
+5007d7c6-0f5c-495f-9be8-a07dce2d84c0,Frame,Home,172.49,HOM-1857-C,33
+0793ad38-3770-483a-beb7-1d73f676a9e7,Sofa,Home,196.35,HOM-5128-B,170
+a74511ff-6a9f-47b1-819a-ed13f90ea49b,Blazer,Apparel,458.79,APP-6082-D,66
+94ef23d9-10f0-4c4a-a127-7305fabccc5c,Soccer Ball,Sports,191.46,SPO-6381-B,343
+5591414a-687b-4656-a1ce-223a2ae00371,Soccer Ball,Sports,214.59,SPO-6928-A,185
+e4125e0c-ecd5-42f0-a924-6009b5f4a556,Pillow,Home,174.16,HOM-8967-B,115
+5ac526b0-038a-42cf-b4e1-0d424bcfbb5d,Pro Speaker,Electronics,256.31,ELE-9843-A,338
+be86a817-eecc-4ee7-9fdf-fe74c592626e,Basic Cabinet,Home,81.36,HOM-3962-B,369
+9a658267-a8b9-400d-be9a-bd8db930b49a,Doll,Toys,339.8,TOY-4891-D,312
+d81cdd4c-1d3c-4cc0-b68f-5f51789c5bb4,Deluxe Plant Pot,Home,158.19,HOM-8684-B,188
+b3c381c4-df5e-4b52-b739-f6f334b327e1,Baseball Glove,Sports,144.48,SPO-7256-D,494
+fa6e3697-6ab8-442d-b319-e8a5371bd9e9,Monitor,Electronics,73.51,ELE-5096-A,328
+56106c05-71fc-4bb4-9801-053f22bb0043,Robot,Toys,55.78,TOY-9452-A,145
+00cfef4a-d233-4557-afc1-b88b3d6a6f9d,Classic Hat,Apparel,416.37,APP-2502-B,418
+e1a8f1d0-ad93-4e43-9e30-20ceafb05cd3,Robot,Toys,210.37,TOY-7495-C,120
+8f04032e-39d2-4ea6-a1d7-9b8aef03fe45,Puzzle,Toys,18.95,TOY-2623-C,405
+5651ad0a-d8fc-4e19-8e9e-456319c138b2,Advanced Speaker,Electronics,349.56,ELE-3273-D,229
+14b6fb5a-c50d-4f3a-a998-90806eefed88,Basketball,Sports,14.41,SPO-4533-B,280
+c6b501a0-fa78-40a2-8a3d-15c5319ea189,Swimming Goggles,Sports,389.21,SPO-4893-C,62
+0cea66ee-f15e-4824-b682-43d70eb97f33,Shorts,Apparel,397.98,APP-8489-A,56
+b7f4279f-b2fb-4558-a264-e1e007cae974,Train Set,Toys,317.82,TOY-4963-B,149
+0ec95d52-db31-439a-bc79-4f6608de408b,Action Figure,Toys,124.08,TOY-7825-B,340
+33e7d1a8-b7f2-430b-a277-a81ca24eeb73,Wallet,Apparel,38.5,APP-9618-A,199
+f2063bab-7066-4093-8793-0da8946dd90f,Doll,Toys,490.61,TOY-5155-A,182
+66739673-7134-4fbf-8697-e26983fbc982,Pro Scarf,Apparel,386.89,APP-6447-B,22
+58f87084-a978-49c4-8604-3d4959169a8d,Shelf,Home,323.18,HOM-8612-D,323
+dbb4add6-a56c-424e-86e1-e2537a37d0dc,Advanced Speaker,Electronics,23.31,ELE-4302-A,405
+4d2e2193-5754-4fa8-a146-bd949f010b43,Laptop,Electronics,158.49,ELE-7524-D,129
+e27a586e-8adc-484d-8d7e-cc7adb36796f,Premium Sweater,Apparel,433.57,APP-6438-C,63
+c2d41b6c-c466-4f84-bf80-32868277652c,Candle,Home,372.94,HOM-7334-C,498
+322d5b92-84a1-4abc-ab12-3987883289fb,TV,Electronics,186.84,ELE-9507-C,410
+a6a6478a-fd76-4845-825b-36a0474c86c1,Classic Watch,Apparel,275.01,APP-6262-A,40
+fcc2e071-fff5-4f84-9d63-848c52353625,Mirror,Home,303.3,HOM-7981-B,353
+fc571a1a-7017-4de8-8bf6-093306fb26a6,Robot,Toys,364.77,TOY-6776-D,140
+edb52155-2b07-4dc6-b3c4-c2f921298a42,Jacket,Apparel,206.07,APP-9406-B,487
+1368d9b6-d6fa-41dd-9f28-9dc2f6df00d4,Sneakers,Apparel,340.65,APP-8179-A,64
+2b1d4ae7-0fdc-47a2-a49e-ef04f3d0ac86,Shorts,Apparel,186.33,APP-7272-A,309
+67f33269-e1bf-44cc-ab4d-a9687bd1213b,Smart Watch,Electronics,189.15,ELE-2259-B,271
+4ddc7fd3-815f-477c-9525-c0d5f7bf52c9,Frame,Home,142.95,HOM-2858-A,376
+a12b6bc5-d04e-4a6c-b914-2a11b70ca207,TV,Electronics,457.2,ELE-2929-C,396
+888d2624-04a0-4ce6-8ffd-31c7627d88ab,Standard Plant Pot,Home,348.52,HOM-9047-B,62
+78e80e2a-45a3-4a4a-ba56-0e1803b65656,Tablet,Electronics,449.85,ELE-8292-A,414
+7b661505-ebbf-463e-9061-b570003b1af5,Clock,Home,277.25,HOM-5757-C,435
+b2baa433-bd37-42a8-a922-40546a8fda5e,Camera,Electronics,256.83,ELE-2988-B,405
