@@ -1,0 +1,15 @@
+You are a developer assistant with filesystem access. Create a SQLite database file named ecom.db and ingest these CSV files in the current workspace: customers.csv, products.csv, orders.csv, order_items.csv, reviews.csv.
+
+1) Create tables with these schemas:
+ - customers(customer_id TEXT PRIMARY KEY, first_name TEXT, last_name TEXT, email TEXT, signup_date TEXT, country TEXT, city TEXT)
+ - products(product_id TEXT PRIMARY KEY, product_name TEXT, category TEXT, price REAL, sku TEXT, in_stock INTEGER)
+ - orders(order_id TEXT PRIMARY KEY, customer_id TEXT, order_date TEXT, status TEXT, total_amount REAL)
+ - order_items(order_item_id TEXT PRIMARY KEY, order_id TEXT, product_id TEXT, quantity INTEGER, unit_price REAL)
+ - reviews(review_id TEXT PRIMARY KEY, product_id TEXT, customer_id TEXT, rating INTEGER, review_text TEXT, review_date TEXT)
+
+2) Import each CSV into its table (ensure proper quoting and types).
+3) Add appropriate foreign key constraints (customer_id in orders -> customers, order_id in order_items -> orders, product_id in order_items -> products, product_id/customer_id in reviews -> products/customers).
+4) Create indexes to speed joins: orders.customer_id, order_items.order_id, order_items.product_id, reviews.product_id.
+5) After import, run a quick integrity check and print: counts for each table and the top 5 rows of orders joined with order_items.
+
+Provide only the code/commands or executable script necessary to do this (e.g., python script or sqlite3 commands). Do not add commentary.

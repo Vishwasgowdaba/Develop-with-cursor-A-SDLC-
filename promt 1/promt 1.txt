@@ -1,0 +1,30 @@
+You are a helpful developer assistant. Generate synthetic e-commerce data and save as CSV files. Create the following five CSV files with realistic values and consistent relationships between them:
+
+1) customers.csv
+ - columns: customer_id (uuid), first_name, last_name, email, signup_date (ISO date), country, city
+ - 200 rows, signup_date spread across the past 2 years
+
+2) products.csv
+ - columns: product_id (uuid), product_name, category, price (decimal two places), sku, in_stock (integer)
+ - 100 rows, categories like "Apparel", "Electronics", "Home", "Toys", "Sports"
+
+3) orders.csv
+ - columns: order_id (uuid), customer_id (matching customers.csv), order_date (ISO), status (placed, shipped, delivered, returned), total_amount (decimal two places)
+ - 500 rows, order_date across past 12 months, total_amount consistent with order_items
+
+4) order_items.csv
+ - columns: order_item_id (uuid), order_id (matching orders.csv), product_id (matching products.csv), quantity (int), unit_price (decimal)
+ - rows for each order (1–4 items per order). Ensure total_amount in orders equals sum(quantity * unit_price) for each order.
+
+5) reviews.csv
+ - columns: review_id (uuid), product_id (matching products.csv), customer_id (matching customers.csv), rating (1-5 int), review_text (short realistic sentence), review_date
+ - 300 rows (not all customers review, and not all products have reviews)
+
+Extra requirements:
+ - Use realistic-looking names and emails.
+ - Ensure no mismatched foreign keys.
+ - For numeric fields, use realistic ranges (prices 5.00–500.00, quantity 1–5).
+ - Output each CSV to the current workspace with header rows, UTF-8 encoded.
+ - After generating, print a one-line summary: number of rows per file and first 3 rows of each file.
+
+Return only code commands or code output needed to create these CSV files (or the CSV files themselves if you can produce them). Do not add commentary.
